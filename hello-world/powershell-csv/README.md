@@ -1,0 +1,2 @@
+What it does: reads new_hires.csv and prints first.last plus @contoso.com, and appends the same lines to hires.log. 
+How to run: from the repo root, powershell -File hello-world\powershell-csv\read_hires.ps1 What learned: split a name, lowercase it, and remove spaces in the last name. Problem: Emma Schäfer showed as a broken character in hires.log because the log encoding was wrong.
