@@ -1,0 +1,10 @@
+{
+  "tickets": [
+    {
+      "key": "IT-1",
+      "summary": "joiner ada.lovelace@contoso.com",
+      "status": "Open",
+      "runbook_url": "https://contoso.atlassian.net/wiki/joiner-runbook"
+    }
+  ]
+}

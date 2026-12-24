@@ -1,0 +1,23 @@
+{
+  "groups": [
+    {
+      "name": "IT-Support",
+      "members": [
+        "manager@contoso.com",
+        "ada.lovelace@contoso.com"
+      ]
+    },
+    {
+      "name": "All-Employees",
+      "members": [
+        "manager@contoso.com"
+      ]
+    },
+    {
+      "name": "Domain-Admins",
+      "members": [
+        "manager@contoso.com"
+      ]
+    }
+  ]
+}

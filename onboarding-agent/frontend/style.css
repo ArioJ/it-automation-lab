@@ -1,0 +1,37 @@
+body {
+  font-family: sans-serif;
+  margin: 0;
+  background: #f4f6f8;
+  color: #1b1f24;
+}
+main {
+  max-width: 760px;
+  margin: 32px auto;
+  padding: 0 16px 48px;
+}
+section {
+  background: white;
+  border: 1px solid #d7dde3;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 16px 0;
+}
+form {
+  display: grid;
+  gap: 8px;
+}
+input, select, button {
+  font: inherit;
+  padding: 8px;
+}
+button {
+  cursor: pointer;
+}
+pre {
+  white-space: pre-wrap;
+  background: #111827;
+  color: #e5e7eb;
+  padding: 12px;
+  border-radius: 6px;
+  min-height: 120px;
+}

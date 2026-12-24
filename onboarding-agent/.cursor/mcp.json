@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "onboarding-agent": {
+      "type": "stdio",
+      "command": "/home/ario/it-automation-lab-git/onboarding-agent/.venv/bin/python",
+      "args": [
+        "/home/ario/it-automation-lab-git/onboarding-agent/server.py"
+      ]
+    }
+  }
+}

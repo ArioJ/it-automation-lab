@@ -1,0 +1,14 @@
+{
+  "runbooks": [
+    {
+      "event_type": "joiner",
+      "title": "Joiner onboarding runbook",
+      "url": "https://contoso.atlassian.net/wiki/joiner-runbook"
+    },
+    {
+      "event_type": "leaver",
+      "title": "Leaver offboarding runbook",
+      "url": "https://contoso.atlassian.net/wiki/leaver-runbook"
+    }
+  ]
+}

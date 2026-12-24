@@ -1,0 +1,19 @@
+{
+  "event_type": "joiner_batch",
+  "users": [
+    {
+      "employee_id": "E2003",
+      "display_name": "Priya Shah",
+      "user_principal_name": "priya.shah@ArioLab.onmicrosoft.com",
+      "department": "Finance",
+      "groups": ["All-Employees"]
+    },
+    {
+      "employee_id": "E2004",
+      "display_name": "Jonas Weber",
+      "user_principal_name": "jonas.weber@ArioLab.onmicrosoft.com",
+      "department": "IT",
+      "groups": ["All-Employees", "IT-Support"]
+    }
+  ]
+}

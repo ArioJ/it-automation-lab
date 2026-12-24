@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Onboarding workflow lab</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main>
+    <h1>Onboarding workflow lab</h1>
+    <p>No model is used. Forms call the same lab tools. Dry-run is the default.</p>
+
+    <section>
+      <h2>Create user</h2>
+      <form id="create-user-form">
+        <input name="user_principal_name" placeholder="nora.berg@ArioLab.onmicrosoft.com" required />
+        <input name="display_name" placeholder="Display name" required />
+        <input name="employee_id" placeholder="E2001" required />
+        <input name="department" placeholder="Finance" required />
+        <label><input type="checkbox" name="apply" /> Apply for real</label>
+        <button type="submit">Run create user</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Assign group</h2>
+      <form id="assign-group-form">
+        <input name="user_principal_name" placeholder="omar.reid@ArioLab.onmicrosoft.com" required />
+        <select name="group_name">
+          <option>All-Employees</option>
+          <option>IT-Support</option>
+        </select>
+        <label><input type="checkbox" name="apply" /> Apply for real</label>
+        <button type="submit">Run assign group</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Check devices</h2>
+      <form id="check-devices-form">
+        <input name="user_principal_name" placeholder="lea.schmidt@ArioLab.onmicrosoft.com" required />
+        <button type="submit">Lookup devices</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Result</h2>
+      <pre id="result">No run yet.</pre>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

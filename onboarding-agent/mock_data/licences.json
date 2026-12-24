@@ -1,0 +1,16 @@
+{
+  "licences": [
+    {
+      "sku": "ENTERPRISEPACK",
+      "name": "Microsoft 365 E3",
+      "assigned_to": [
+        "manager@contoso.com"
+      ]
+    },
+    {
+      "sku": "SPE_E5",
+      "name": "Microsoft 365 E5",
+      "assigned_to": []
+    }
+  ]
+}

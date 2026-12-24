@@ -1,0 +1,12 @@
+{
+  "event_type": "leaver",
+  "employee_id": "E1001",
+  "first_name": "Ada",
+  "last_name": "Lovelace",
+  "display_name": "Ada Lovelace",
+  "user_principal_name": "ada.lovelace@contoso.com",
+  "department": "IT",
+  "job_title": "Support Engineer",
+  "manager_upn": "manager@contoso.com",
+  "end_date": "2026-12-31"
+}

@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "employee_id": "E1000",
+      "display_name": "Contoso Manager",
+      "user_principal_name": "manager@contoso.com",
+      "department": "IT",
+      "enabled": true
+    },
+    {
+      "employee_id": "E1001",
+      "display_name": "Ada Lovelace",
+      "user_principal_name": "ada.lovelace@contoso.com",
+      "department": "IT",
+      "enabled": false
+    }
+  ]
+}
